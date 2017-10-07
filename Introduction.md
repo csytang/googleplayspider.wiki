@@ -1,24 +1,7 @@
 # Google-PlaySpider Tool
 ## Project 
   * This tool is under __RGC project__ with Hong Kong Government;
-  * The tool will download the App information from Google Play. 
-  
-## HowTo
-  To run this tool, please use following command:
-  ```
-  scrapy crawl GooglePlaySpider
-  ```
-  under any folder of this project.
-  
-## Environment
-  The project is developed under following environment:
-  
-  * Python 3.4
-  * sqlite
-  * [Scrapy framework](https://scrapy.org)
-  * OS: Windows, MacOS, Linux.
-   
-The tool should be compatiable with other platform, but not fully tested.
+  * The tool will automatically download the Android App information from Google Play. 
   
 ## Project Host Page
   For more information, please visit our project host page at:[RGC-project-Android](http://www.chrisyttang.org/android-instant-app/index.html)
