@@ -34,11 +34,6 @@ Following data are explored and extracted from Google Play,
 ## Output
 The output will be redirect to the sqlite DB named ```googleplay.db```, which could be found under the root of this diretory.
   
-## TODO List and ChangeLog
-
-- TODO list for new features：[ToDo](./TODO.md)
-- Change log：[changelog](./changelog.md)
-
 ## Contribution & New Features
 If you need any new features or you want to cooperate with us, please rise a new issue for feature requirest and send an email for cooperation or pull a Request;
   
