@@ -4,7 +4,6 @@ Google Play Spider Tool
 =====================
 
 - [[Home]]
-- [[Introduction]]
 - [[Tutorials]]
 - [[TODO]]
 - [[ChangeLog]]
