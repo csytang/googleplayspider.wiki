@@ -1,1 +1,1 @@
-GooglePlaySpider-Chris Tang-https://www.chrisyttang.org
+GooglePlaySpider - Chris Tang - https://www.chrisyttang.org
