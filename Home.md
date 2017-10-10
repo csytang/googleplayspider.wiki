@@ -32,13 +32,14 @@ Following data are explored and extracted from Google Play,
 21. Developer ID;
 
 ## Output
-The output will be redirect to the sqlite DB named ```googleplay.db```, which could be found under the root of this diretory.
+The output will be redirected to the sqlite DB named ```googleplay.db```, which could be found under the root of this directory.
   
 ## Contribution & New Features
-If you need any new features or you want to cooperate with us, please rise a new issue for feature requirest and send an email for cooperation or pull a Request;
+If you need any new features or you want to cooperate with us, please raise a new issue for feature requires and send an email for cooperation or pull a Request;
   
 ## Developer
 For help, please contact __Yutian Tang__  via e-mail chris.yttang(AT)hotmail.com or create a new issue with the issue tracker.
 
 ## Donate
-https://www.paypal.me/csytang/5[PayPal - 5HKD](https://www.paypal.me/csytang/5)
+If this software helps you in your daily work and research, please consider supporting our development process.
+[PayPal - 5HKD](https://www.paypal.me/csytang/5)
