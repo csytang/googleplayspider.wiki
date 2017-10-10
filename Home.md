@@ -42,4 +42,13 @@ For help, please contact __Yutian Tang__  via e-mail chris.yttang(AT)hotmail.com
 
 ## Donate
 If this software helps you in your daily work and research, please consider supporting our development process.
+
 [PayPal - 5HKD](https://www.paypal.me/csytang/5)
+
+[PayPal - 10HKD](https://www.paypal.me/csytang/10)
+
+[PayPal - 20HKD](https://www.paypal.me/csytang/20)
+
+[PayPal - 100HKD](https://www.paypal.me/csytang/100)
+
+[PayPal - Any](https://www.paypal.me/csytang/)
