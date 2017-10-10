@@ -39,3 +39,6 @@ If you need any new features or you want to cooperate with us, please rise a new
   
 ## Developer
 For help, please contact __Yutian Tang__  via e-mail chris.yttang(AT)hotmail.com or create a new issue with the issue tracker.
+
+## Donate
+https://www.paypal.me/csytang/5[PayPal - 5HKD](https://www.paypal.me/csytang/5)
